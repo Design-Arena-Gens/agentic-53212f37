@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Editorial feel */
+:root { --accent: 18 19% 28%; }
+
+@layer base {
+  html { font-feature-settings: "liga", "kern"; }
+}
+
+@layer components {
+  .editorial-card {
+    @apply bg-white shadow-sm hover:shadow-md transition rounded-md overflow-hidden border border-zinc-200/70;
+  }
+  .editorial-title {
+    @apply font-display text-xl leading-snug tracking-tight;
+  }
+  .editorial-price {
+    @apply text-sm font-medium text-zinc-700;
+  }
+}
